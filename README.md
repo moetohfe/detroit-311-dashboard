@@ -157,4 +157,4 @@ Public data published by the City of Detroit Department of Innovation & Technolo
 ## Author
 
 **Mohammad Tohfe**, Data Science, University of Michigan–Dearborn
-[LinkedIn](https://www.linkedin.com/in/mohammad-tohfe-307aa8430) · [Portfolio](https://mtohfe.wixsite.com/my-resume)
+[LinkedIn](https://www.linkedin.com/in/mohammad-tohfe-307aa8430) · [Portfolio](https://moetohfe.github.io/portfolio/)
